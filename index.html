@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Personal Portfolio - Pawan Kumavat</title>
+    <title>My Portfolio</title>
 
     <!-- bootstrap css cdn link  -->
     <link
@@ -65,23 +65,32 @@
               <a class="nav-link" aria-current="page" href="#">Home</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#service">Service</a>
+              <a class="nav-link" href="#service">About Me</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#about">About</a>
+              <a class="nav-link" href="#about">Skills</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#portfolio">Portfolio</a>
+              <a class="nav-link" href="#portfolio">Projects</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#testimonial">Testimonials</a>
+              <a class="nav-link" href="#contact">Contact</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="#blog">Blog</a>
             </li>
           </ul>
         </div>
-        <button class="c-btn ms-4 py-2 px-4 rounded-pill d-none d-md-block">Contact</button>
+        <!-- <button class="c-btn ms-4 py-2 px-4 rounded-pill d-none d-md-block">Contact</button> -->
+        <button class="c-btn ms-4 py-2 px-4 rounded-pill d-none d-md-block">
+          <!-- here download attribute is used for adding download functionality to button  -->
+          <a
+            href="Entry Level Web Developer Resume.pdf"
+            download="SampleCV"
+            style="text-decoration: none;color: #fff;"
+            >Download CV</a
+          >
+        </button>
       </div>
     </nav>
     <!-- navbar ends here -->
@@ -239,15 +248,6 @@
               Quia voluptas sit aspernatur aut odit aut fugit, sed ruiano
               consequntar magni dolores.
             </p>
-            <button class="c-btn h-btn mt-3 py-3 px-5 rounded-pill">
-              <!-- here download attribute is used for adding download functionality to button  -->
-              <a
-                href="Entry Level Web Developer Resume.pdf"
-                download="SampleCV"
-                style="text-decoration: none;color: #fff;"
-                >Download CV</a
-              >
-            </button>
           </div>
         </div>
       </div>
@@ -258,7 +258,7 @@
     <section class="portfolio" id="portfolio">
       <div class="heading text-center pt-5">
         <small>Creative Work</small>
-        <h3>Check My Portfolio</h3>
+        <h3>Check My Projects</h3>
       </div>
 
       <div id="myBtnContainer" class="text-center mt-4">
@@ -788,43 +788,55 @@
           </div>
         </div>
         <div class="col-md-5 col-10 mt-3 mt-md-0" data-aos="slide-left">
-          <div class="contact-form">
+          <form id="contact-form" class="contact-form">
             <div class="mb-3">
               <input
                 type="text"
                 class="form-control"
-                id="exampleFormControlInput1"
+                id="user_name"
+                name="user_name"
                 placeholder="Name"
+                required
               />
             </div>
             <div class="mb-3">
               <input
                 type="email"
                 class="form-control"
-                id="exampleFormControlInput1"
-                placeholder="E-mail"
+                id="user_email"
+                name="user_email"
+                placeholder="Email"
+                required
               />
             </div>
             <div class="mb-3">
               <input
                 type="text"
                 class="form-control"
-                id="exampleFormControlInput1"
-                placeholder="Mobile No."
+                id="subject"
+                name="subject"
+                placeholder="Subject"
+                required
               />
             </div>
             <div class="mb-3">
               <textarea
                 class="form-control"
-                id="exampleFormControlTextarea1"
-                placeholder="Message"
+                id="message"
+                name="message"
                 rows="5"
+                placeholder="Message"
+                required
               ></textarea>
             </div>
-            <button class="c-btn h-btn mt-3 py-3 px-5 rounded-pill">
-              Submit
-            </button>
-          </div>
+            <button type="submit" class="c-btn mt-3 py-2 px-4 rounded-pill">Send Message</button>
+            <div id="success-message" class="alert alert-success mt-3" style="display: none;">
+              Your message has been sent successfully!
+            </div>
+            <div id="error-message" class="alert alert-danger mt-3" style="display: none;">
+              There was an error sending your message. Please try again later.
+            </div>
+          </form>
         </div>
       </div>
     </section>
@@ -845,15 +857,15 @@
       <div class="link-group mt-5" data-aos="fade-up">
         <a href="#home">Home</a>
         <div class="vr"></div>
-        <a href="#about">About</a>
+        <a href="#about">About Me</a>
         <div class="vr"></div>
-        <a href="#service">Service</a>
+        <a href="#service">Skills</a>
         <div class="vr"></div>
-        <a href="#portfolio">Portfolio</a>
-        <div class="vr"></div>
-        <a href="#blog">Blog</a>
+        <a href="#portfolio">Projects</a>
         <div class="vr"></div>
         <a href="#contact">Contact</a>
+        <div class="vr"></div>
+        <a href="#blog">Blog</a>
       </div>
       <div class="social-links mt-5" data-aos="fade-up">
         <button href="" class="rounded-pill dribble">
@@ -888,8 +900,11 @@
         offset: 50,
       });
     </script>
-    <!-- custom js file linking -->
+    <!-- custom js files -->
     <script src="js/script.js"></script>
+    <script src="js/contact.js"></script>
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
     
   </body>
 </html>

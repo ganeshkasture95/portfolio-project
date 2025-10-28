@@ -1,31 +1,18 @@
 <div align="center">
-  
-  ![GitHub repo size](https://img.shields.io/github/repo-size/pawantech12/portfolio-website)
-  ![GitHub stars](https://img.shields.io/github/stars/pawantech12/portfolio-website?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/pawantech12/portfolio-website?style=social)
-
-  <br />
-
-  <h2 align="center">Responsive Portfolio Website</h2>
-
-  Responsive Portfolio Website using HTML, CSS, and JavaScript.
-
-  <a href="https://pawantech12.github.io/portfolio-website/"><strong>➥ Live Demo</strong></a>
-
+  <h2 align="center">My Portfolio Website</h2>
+  <p>A responsive portfolio website built with HTML, CSS, and JavaScript.</p>
 </div>
 
 <br />
 
-### Desktop Preview
+## Features
 
-https://github.com/pawantech12/portfolio-website/assets/118673866/0322c419-a173-4aa9-a360-b09bd7bd24aa
+## Technologies Used
 
-### Prerequisites
-
-Before you begin, ensure you have met the following requirements:
-
-* You Should Know Basic or Intermediate of HTML ,CSS and JavaScript
-* This website is developed by bootstrap 5 copy below code :
+* HTML5
+* CSS3
+* JavaScript
+* Bootstrap 5
 ```
 <!--- Bootstrap 5 css CDN Link --->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous" />
@@ -95,49 +82,30 @@ AOS.init({
 
 * For More Guidence Click on <a href="https://github.com/michalsnik/aos/blob/next/README.md">AOS Animation</a>
 
-### Project Contain
+### Key Features
 
-* Sticky Responsive Navigation Bar
+* Responsive Navigation Bar
 * Hero Section
-* Expertise section
-* Skill Section with Progress Animation
-* Working Portfolio Section
-* Testimonial Section
+* Skills Section with Animated Progress Bars
+* Portfolio Showcase
+* Testimonials
 * Blog Section
-* Contact Section
-* Footer Section
-* Fully Responsive for all devices
+* Contact Form
+* Mobile-First Design
 
-### Font Family
- 
- * I have Used Google Fonts - Josefin Sans 
-```
-<!-- google font link -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
-```
+## Getting Started
 
-### Run Locally
+1. Clone this repository
+2. Open `index.html` in your browser
+3. Start customizing the content to make it your own
 
-To run **Personal Portfolio** locally, run this command on your git bash:
+## Customization
 
-Linux and macOS:
+1. Update the `index.html` file with your personal information
+2. Replace the images in the `images` folder with your own
+3. Modify the color scheme in `css/style.css` to match your brand
+4. Update the JavaScript in `js/script.js` for any custom functionality
 
-```bash
-sudo git clone https://github.com/pawantech12/portfolio-website.git
-```
+## License
 
-Windows:
-
-```bash
-git clone https://github.com/pawantech12/portfolio-website.git
-```
-
-### Contact
-
-If you want to contact with me you can reach me at [Instagram](https://www.instagram.com/codewithpawan/).
-
-### License
-
-This project is **Free To Use** and does not contains any license.
+This project is open source and available under the [MIT License](LICENSE).
